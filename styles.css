@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marina T — Redesigns</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Marina T — UI/UX redesigns, case studies and concept art.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <h1>Marina T — Redesigns</h1>
+      <p class="tagline">UI/UX + visual redesigns — curated projects & Instagram highlights</p>
+      <nav class="top-nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="card">
+      <div class="hero-left">
+        <h2>Featured Project: Instagram UI Redesign</h2>
+        <p>A concise intro sentence about your approach to redesigns — goals, tools, and outcomes.</p>
+        <a class="cta" href="#work">See projects</a>
+      </div>
+      <div class="hero-right">
+        <!-- Replace with a featured image from Instagram -->
+        <img id="featured" src="assets/featured-placeholder.jpg" alt="Featured redesign preview">
+      </div>
+    </section>
+
+    <section id="work" class="card">
+      <h2>Recent redesigns</h2>
+      <p class="muted">Click a thumbnail to open the case study.</p>
+
+      <div id="gallery" class="grid">
+        <!-- Card template: duplicate and replace images/text -->
+        <article class="project" data-title="Instagram Feed Rework" data-desc="Cleaned up feed hierarchy and improved engagement flows." data-img="assets/project1.jpg">
+          <img src="assets/project1-thumb.jpg" alt="Project 1 thumbnail">
+          <h3>Instagram Feed Rework</h3>
+        </article>
+
+        <article class="project" data-title="Profile Redesign" data-desc="Profile layout, highlights and CTA improvements." data-img="assets/project2.jpg">
+          <img src="assets/project2-thumb.jpg" alt="Project 2 thumbnail">
+          <h3>Profile Redesign</h3>
+        </article>
+
+        <article class="project" data-title="Onboarding Flow" data-desc="New user onboarding — simplified steps and clearer affordances." data-img="assets/project3.jpg">
+          <img src="assets/project3-thumb.jpg" alt="Project 3 thumbnail">
+          <h3>Onboarding Flow</h3>
+        </article>
+
+        <!-- Add more projects here -->
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About Marina</h2>
+      <p>Brief bio: your role (e.g., UI/UX designer), location (optional), principal tools (Figma, Adobe XD, etc.), and a sentence about your design philosophy.</p>
+      <p class="muted">Instagram: <a href="https://instagram.com/marina_t_redesigns" id="instalink" target="_blank" rel="noopener">@marina_t_redesigns</a> (replace with your real handle if different)</p>
+    </section>
+
+    <section id="instagram" class="card">
+      <h2>Instagram highlights</h2>
+      <p class="muted">Recent posts from Instagram — replace with your embed code or images.</p>
+
+      <!-- Placeholder grid; to embed real posts you can paste Instagram embed block(s) here -->
+      <div class="ig-grid">
+        <div class="ig-item"><img src="assets/ig1.jpg" alt="IG 1"></div>
+        <div class="ig-item"><img src="assets/ig2.jpg" alt="IG 2"></div>
+        <div class="ig-item"><img src="assets/ig3.jpg" alt="IG 3"></div>
+        <div class="ig-item"><img src="assets/ig4.jpg" alt="IG 4"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>If you’d like to collaborate, email: <a href="mailto:hello@marina.example">hello@marina.example</a></p>
+      <p class="muted">Or use this simple contact form (Netlify / Formspree instructions in README).</p>
+
+      <form id="contact-form" method="POST" data-netlify="true" name="contact">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <small>© <span id="year"></span> Marina T — Redesigns</small>
+      <div class="social">
+        <a href="https://instagram.com/marina_t_redesigns" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+      <img id="modal-img" src="" alt="">
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
